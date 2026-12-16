@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>Jean-Yves</title>
+<defs>
+<radialGradient id="red" cx=".28" cy=".2" r=".96">
+<stop stop-color="#942c40"/><stop offset=".46" stop-color="#75172a"/><stop offset="1" stop-color="#490b1b"/>
+</radialGradient>
+<linearGradient id="gold" x1="0" x2=".83" y1=".08" y2="1">
+<stop stop-color="#f6c880"/><stop offset=".31" stop-color="#fff5c9"/><stop offset=".49" stop-color="#fff1c0"/><stop offset=".78" stop-color="#eabd78"/><stop offset="1" stop-color="#fff3ba"/>
+</linearGradient>
+<style>@media(max-width:24px){path:first-child{stroke-width:1.1}path:last-child{stroke-width:2.08}}</style>
+</defs>
+<rect width="64" height="64" rx="12" fill="url(#red)"/>
+<g fill="url(#gold)" stroke="url(#gold)" stroke-linejoin="round">
+<path stroke-width="0.5" d="M12 7.52H29.43V9.09Q28.31 9.11 27.45 9.19Q26.59 9.27 25.95 9.47Q25.31 9.66 24.88 10.01Q24.45 10.36 24.19 10.92Q23.93 11.48 23.8 12.28Q23.67 13.07 23.67 14.17V44.44Q23.67 46.16 23.24 47.58Q22.81 49 21.94 50.22Q21.06 51.45 19.74 52.57Q19.06 53.14 18.28 53.67Q17.5 54.21 16.64 54.66Q15.78 55.12 14.88 55.47Q13.98 55.82 13.07 56.02Q12.15 56.21 11.24 56.21Q10.33 56.21 9.46 55.99Q8.59 55.77 7.83 55.39Q7.08 55.01 6.48 54.51Q5.88 54 5.54 53.43Q5.2 52.88 5.28 52.4Q5.36 51.91 5.76 51.51Q6.16 51.11 6.76 50.77Q7.18 50.53 7.65 50.36Q8.12 50.19 8.57 50.14Q9.03 50.09 9.42 50.21Q9.81 50.33 10.07 50.66Q10.57 51.26 11.03 51.76Q11.5 52.25 12 52.62Q12.49 52.98 13.07 53.18Q13.64 53.37 14.32 53.37Q15.7 53.37 16.57 52.54Q17.44 51.71 17.85 50.05Q18.25 48.4 18.25 45.97V14.17Q18.25 13.1 18.17 12.31Q18.09 11.51 17.87 10.96Q17.65 10.42 17.22 10.06Q16.79 9.71 16.1 9.5Q15.41 9.3 14.4 9.21Q13.38 9.11 12 9.09Z"/>
+<path stroke-width="1.14" d="M37.42 50.2V49.31H41.53V33.76L31.13 16.89H27.64V16H40.86V16.89H36.14L45.33 31.96L54.36 16.89H49.57V16H58.88V16.89H55.41L45.86 32.74V49.31H50.44V50.2Z"/>
+</g></svg>
